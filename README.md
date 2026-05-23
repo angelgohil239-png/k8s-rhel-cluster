@@ -56,3 +56,7 @@ Docker Hub
 Kubernetes Deployment
    ↓
 Application exposed via NodePort
+
+## Docker Hub Repository
+
+https://hub.docker.com/r/08121999/flask-app
